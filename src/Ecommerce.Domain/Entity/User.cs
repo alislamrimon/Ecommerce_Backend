@@ -12,6 +12,8 @@ public class User : Base
     public string Email { get; set; } = string.Empty;
     public string Name { get; set; } = string.Empty;
     public bool IsRegister { get; set; }
+    public bool IsActive { get; set; }
+    public bool IsDeleted { get; set; }
 
 
     public ICollection<Credential> Credentials { get; set; }
